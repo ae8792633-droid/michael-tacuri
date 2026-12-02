@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Michael Tacuri — Portafolio arquitectónico. Exploración arquitectónica, pensamiento espacial y diseño contemporáneo desde Ecuador.">
+  <meta name="theme-color" content="#f3f1eb">
+  <title>Michael Tacuri — Architecture & Design</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+  <style>
+    :root{--paper:#f3f1eb;--ink:#1c1c19;--muted:#77766f;--line:rgba(28,28,25,.18);--accent:#9b927f}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Arial,sans-serif;font-weight:300}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1480px,calc(100% - 11.5vw));margin:auto}
+    header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding:0 5.75vw;position:relative;z-index:5;background:var(--paper)}
+    .brand{display:flex;flex-direction:column;gap:5px}.brand strong{font-size:18px;letter-spacing:.16em;font-weight:600}.brand span{font-size:9px;letter-spacing:.32em;color:var(--muted)}
+    nav{display:flex;gap:clamp(18px,3vw,48px);align-items:center}nav a,.lang{font-size:10px;letter-spacing:.17em;text-transform:uppercase}nav a{color:#55544e;transition:color .2s}nav a:hover{color:#000}
+    .lang{border:1px solid var(--line);padding:10px 13px;background:transparent;cursor:pointer;color:var(--ink)}
+    .hero{padding-top:55px}.eyebrow{font-size:10px;letter-spacing:.31em;text-transform:uppercase;color:var(--muted);margin:0 0 48px}
+    .hero-title{font-family:"Playfair Display",Georgia,serif;font-size:clamp(76px,12.5vw,190px);line-height:.78;letter-spacing:-.065em;font-weight:500;margin:0;max-width:1050px}
+    .hero-title em{display:block;color:#a29e95;font-weight:500;margin-left:.09em}
+    .hero-bottom{display:flex;justify-content:space-between;align-items:flex-end;margin:42px 0 54px;gap:30px}
+    .intro{font-size:14px;line-height:1.9;color:#6d6b64;max-width:430px;margin:0}
+    .scroll{font-size:9px;letter-spacing:.24em;text-transform:uppercase;white-space:nowrap}
+    .cover{height:clamp(380px,56vw,760px);overflow:hidden;position:relative;background:#d7d4cc}
+    .cover img{width:100%;height:100%;object-fit:cover;object-position:center 48%;display:block}
+    .cover:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.12),transparent 55%),linear-gradient(0deg,rgba(0,0,0,.18),transparent 35%);pointer-events:none}
+    .cover-caption{position:absolute;z-index:1;bottom:25px;left:28px;color:white;font-size:9px;letter-spacing:.2em;text-transform:uppercase}
+    section{padding:120px 0;border-bottom:1px solid var(--line)}.section-top{display:flex;justify-content:space-between;gap:30px;align-items:flex-start;margin-bottom:55px}
+    .kicker{font-size:10px;letter-spacing:.25em;color:var(--muted);text-transform:uppercase}.section-title{font-family:"Playfair Display",Georgia,serif;font-size:clamp(48px,7vw,92px);font-weight:500;letter-spacing:-.045em;line-height:.95;margin:0}
+    .manifesto-copy{max-width:690px;margin-left:auto;font-size:clamp(18px,2vw,25px);line-height:1.65;color:#5f5d56}
+    .project-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.project{border-top:1px solid var(--line);padding-top:18px}.project-visual{height:310px;background:#e5e2da;display:flex;align-items:center;justify-content:center;color:#888477;font-size:10px;letter-spacing:.2em;text-transform:uppercase}
+    .project h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:30px;margin:20px 0 8px}.project p{color:var(--muted);font-size:12px;line-height:1.7;margin:0}
+    .note{font-size:11px;color:var(--muted);margin-top:30px;line-height:1.8}
+    .contact{display:flex;justify-content:space-between;align-items:flex-end;gap:30px}.contact a.big{font-family:"Playfair Display",Georgia,serif;font-size:clamp(36px,6vw,78px);line-height:1.05;letter-spacing:-.04em}
+    footer{padding:28px 5.75vw;display:flex;justify-content:space-between;color:var(--muted);font-size:9px;letter-spacing:.14em;text-transform:uppercase}
+    @media(max-width:760px){header{height:auto;min-height:76px;padding:18px 6vw;align-items:flex-start}.brand strong{font-size:15px}nav{gap:12px;flex-wrap:wrap;justify-content:flex-end;max-width:60%}nav a{font-size:8px}.lang{font-size:8px;padding:7px}.wrap{width:88%}.hero{padding-top:42px}.eyebrow{margin-bottom:38px}.hero-title{font-size:clamp(66px,16vw,112px)}.hero-bottom{align-items:flex-start;flex-direction:column;margin:34px 0 35px}.cover{height:62vh;min-height:360px}.cover img{object-position:54% center}section{padding:78px 0}.section-top{display:block;margin-bottom:35px}.section-title{margin-top:18px}.manifesto-copy{margin:35px 0 0;font-size:17px}.project-grid{grid-template-columns:1fr}.project-visual{height:240px}.contact{display:block}.contact a.big{display:block;margin-top:30px}footer{padding:24px 6vw;gap:15px;flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <header>
+    <a class="brand" href="#inicio" aria-label="Michael Tacuri, inicio"><strong>MT</strong><span>ARCHITECTURE &amp; DESIGN</span></a>
+    <nav aria-label="Navegación principal">
+      <a href="#manifiesto">Manifiesto</a><a href="#proyectos">Proyectos</a><a href="#tesis">Tesis</a><a href="#evolucion">Evolución</a><a href="#contacto">Contacto</a>
+    </nav>
+    <button class="lang" id="lang" type="button" aria-label="Cambiar idioma">EN / ES</button>
+  </header>
+
+  <main id="inicio">
+    <div class="wrap hero">
+      <p class="eyebrow" data-es="Portafolio arquitectónico · Ecuador" data-en="Architectural portfolio · Ecuador">Portafolio arquitectónico · Ecuador</p>
+      <h1 class="hero-title">MICHAEL <em>TACURI.</em></h1>
+      <div class="hero-bottom">
+        <p class="intro" data-es="Exploración arquitectónica, pensamiento espacial y diseño contemporáneo. Una búsqueda constante de equilibrio entre espacio, materia y experiencia humana." data-en="Architectural exploration, spatial thinking and contemporary design. A constant search for balance between space, material and human experience.">Exploración arquitectónica, pensamiento espacial y diseño contemporáneo. Una búsqueda constante de equilibrio entre espacio, materia y experiencia humana.</p>
+        <a class="scroll" href="#manifiesto" data-es="Desplázate para explorar ↓" data-en="Scroll to explore ↓">Desplázate para explorar ↓</a>
+      </div>
+    </div>
+    <div class="wrap cover">
+      <img src="assets/portada-arquitectura.webp" alt="Conjunto arquitectónico contemporáneo con torres de estructura diagonal de madera y espacios públicos">
+      <span class="cover-caption">Architecture · Structure · Human experience</span>
+    </div>
+
+    <section id="manifiesto"><div class="wrap">
+      <div class="section-top"><span class="kicker">01 / Manifesto</span><h2 class="section-title" data-es="Una mirada<br>al espacio." data-en="A way of<br>seeing space.">Una mirada<br>al espacio.</h2></div>
+      <p class="manifesto-copy" data-es="Entiendo la arquitectura como una práctica que conecta las necesidades humanas con el lugar, la materialidad y la luz. Cada proyecto es una oportunidad para investigar, cuestionar y construir espacios claros, sensibles y duraderos." data-en="I understand architecture as a practice that connects human needs with place, materiality and light. Each project is an opportunity to investigate, question and shape spaces that are clear, sensitive and enduring.">Entiendo la arquitectura como una práctica que conecta las necesidades humanas con el lugar, la materialidad y la luz. Cada proyecto es una oportunidad para investigar, cuestionar y construir espacios claros, sensibles y duraderos.</p>
+    </div></section>
+
+    <section id="proyectos"><div class="wrap">
+      <div class="section-top"><span class="kicker">02 / Selected work</span><h2 class="section-title">Proyectos<br>seleccionados.</h2></div>
+      <div class="project-grid">
+        <article class="project"><div class="project-visual">Proyecto 01 · Imagen por incorporar</div><h3>Vivienda multifamiliar</h3><p>Dorado, Quito, Ecuador · Proyecto académico · 5 niveles</p></article>
+        <article class="project"><div class="project-visual">Proyecto 02 · Próximamente</div><h3>Investigación espacial</h3><p>Diseño, contexto y exploración material</p></article>
+      </div>
+      <p class="note">Esta sección está preparada para incorporar tus planos, renders, fotografías, diagramas y fichas técnicas de cada proyecto.</p>
+    </div></section>
+
+    <section id="tesis"><div class="wrap"><div class="section-top"><span class="kicker">03 / Thesis</span><h2 class="section-title">Pensamiento<br>y proceso.</h2></div><p class="manifesto-copy">La arquitectura se desarrolla a través de preguntas: cómo habitamos, cómo nos relacionamos con el entorno y cómo la técnica puede dar forma a una experiencia significativa.</p></div></section>
+
+    <section id="evolucion"><div class="wrap"><div class="section-top"><span class="kicker">04 / Evolution</span><h2 class="section-title">Aprender.<br>Explorar. Crear.</h2></div><p class="manifesto-copy">Un registro de investigación, experimentación y crecimiento: desde los primeros conceptos y bocetos hasta la resolución espacial y técnica.</p></div></section>
+
+    <section id="contacto"><div class="wrap contact"><div><span class="kicker">05 / Contact</span><h2 class="section-title">Hablemos.</h2></div><a class="big" href="#contacto">Añadir correo<br>de contacto ↗</a></div></section>
+  </main>
+  <footer><span>© 2026 Michael Tacuri</span><span>Architecture &amp; Design · Ecuador</span><a href="#inicio">Volver arriba ↑</a></footer>
+  <script>
+    const button=document.getElementById('lang');let english=false;
+    button.addEventListener('click',()=>{english=!english;document.documentElement.lang=english?'en':'es';document.querySelectorAll('[data-es]').forEach(el=>{el.innerHTML=english?el.dataset.en:el.dataset.es});});
+  </script>
+</body>
+</html>
